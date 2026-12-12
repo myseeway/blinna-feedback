@@ -8,6 +8,8 @@ Reading a long document? When a reminder is due, Blinna lights the corners of yo
 
 ### Starting and pausing
 
+To try Blinna with your own document, open its Microsoft Store page on your Windows PC. Check whether **Free trial** is available and review the terms shown there. The full app is a paid purchase with an English interface.
+
 1. Press the pearl button, read the privacy explanation, turn back to the front and press the pearl again.
 2. To give the camera back before a call, choose **Pause care** in the system tray. Closing the window with **X** can leave care active.
 3. Choose **Quit** to stop and save the stopped state. If you leave care enabled, it can resume after unlock, wake or sign-in.
@@ -18,6 +20,8 @@ The free [12-second reading sample](https://blinna-windows-demo.deed.page/readin
 
 ### Public feedback
 
+**Still seeing a camera light after pausing?** Other apps can be using the device. The light alone can’t identify which one. These [two observation sheets](https://blinna-windows-demo.deed.page/session-notes.html?src=feedback) keep the Windows indicator, the timed cue and the browser simulation separate. The sheets use no camera and send no answers. Copy only the lines you want to share.
+
 Please [check existing questions](https://github.com/myseeway/blinna-feedback/issues) first. A short description of the action, expected result and observed result is enough. Issues are public and require a GitHub account. **Keep camera images, private documents, diagnostic files, medical information, emails and order details out of public posts.** For billing or refunds, use [Microsoft Store support](https://support.microsoft.com/microsoft-store).
 
 ## 简体中文
@@ -26,11 +30,15 @@ Please [check existing questions](https://github.com/myseeway/blinna-feedback/is
 
 [在 Microsoft Store 查看付费 Windows 应用](https://apps.microsoft.com/detail/9pbq57xr6m73?cid=bl-feedback-cn) · [免费网页演示](https://blinna-windows-demo.deed.page/zh-hans.html?src=feedback) · [公开反馈](https://github.com/myseeway/blinna-feedback/issues/new/choose)
 
+想在自己的电脑上试用，可以打开 Windows 里的 Microsoft Store，看看 Blinna 页面是否显示「免费试用版」。试用条件以商店显示为准。完整版付费，界面为英文。
+
 - **第一次启动**　按珍珠按钮，阅读隐私说明，返回正面，再按一次开始。
 - **开会前**　在系统托盘选 **Pause care** 暂停并释放摄像头。点窗口的 **X** 可能仍会在后台运行。
 - **离开电脑前**　选 **Quit** 可退出并记住停止状态。保持启用时，解锁、唤醒或登录后可能恢复提醒。
 
 可以先打开[中文试读](https://blinna-windows-demo.deed.page/reading-timer-zh-hans.html?src=feedback)，读到一半时留意四角。12 秒是网页示范用的时长。在[并排对照页](https://blinna-windows-demo.deed.page/compare-zh-hans.html?src=feedback)依次点「同时显示提示」和「模拟眨眼一次」，就能看出两种提醒的差别。网页无需摄像头。
+
+**暂停后摄像头的灯还亮着？** 其他应用也可能在使用摄像头。指示灯本身无法说明是哪个应用。可以用[试用记录表](https://blinna-windows-demo.deed.page/session-notes-zh-hans.html?src=feedback)分开记录 Windows 的设备指示、定时提示和网页模拟结果。表格不调用摄像头，也不会发送记录。只需复制你想分享的几行。
 
 反馈需要登录 GitHub。请先[查找已有问题](https://github.com/myseeway/blinna-feedback/issues)，再注明用的是 Windows 应用还是网页演示。用几句话写清操作和结果即可。所有留言公开可见，请勿附拍摄画面、私人文档、诊断文件、健康信息、邮箱或订单资料。
 
