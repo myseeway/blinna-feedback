@@ -14,7 +14,7 @@ Reading a long document? When a reminder is due, Blinna lights the corners of yo
 
 Camera images stay in memory on your PC. Blinna does not save or upload them. It stores settings and small timing summaries locally. [Read the privacy notice](https://cdn.storeedgefd.dsx.mp.microsoft.com/wus2/privacy-policy-storage/87900090/00014114189256001222/1152921505700384139/privacy_policy_a9c5ad6e-9fbb-4ed5-bfaf-1fe71a410eb5.txt).
 
-The [12-second reading sample](https://blinna-windows-demo.deed.page/reading-timer.html?src=feedback) is a free simulation without camera access. Its timing is specific to the web sample.
+The free [12-second reading sample](https://blinna-windows-demo.deed.page/reading-timer.html?src=feedback) runs without camera access. The 12-second interval is specific to that page. To see why a timed cue and a blink-triggered fade look different, [compare them side by side](https://blinna-windows-demo.deed.page/compare.html?src=feedback) and simulate one blink.
 
 ### Public feedback
 
@@ -24,12 +24,14 @@ Please [check existing questions](https://github.com/myseeway/blinna-feedback/is
 
 读文档时，Blinna 会在屏幕四角亮起柔光，提醒你眨眼。摄像头检测到闭眼后，柔光淡出。摄像头不可用时，应用会继续定时提醒并重试。画面只在本机处理，不保存、不上传。偏好设置和少量计时摘要保存在电脑上。
 
-[在 Microsoft Store 查看付费 Windows 应用](https://apps.microsoft.com/detail/9pbq57xr6m73?cid=bl-feedback-cn) · [免费网页演示](https://blinna-windows-demo.deed.page/?src=feedback) · [公开反馈](https://github.com/myseeway/blinna-feedback/issues/new/choose)
+[在 Microsoft Store 查看付费 Windows 应用](https://apps.microsoft.com/detail/9pbq57xr6m73?cid=bl-feedback-cn) · [免费网页演示](https://blinna-windows-demo.deed.page/zh-hans.html?src=feedback) · [公开反馈](https://github.com/myseeway/blinna-feedback/issues/new/choose)
 
 - **第一次启动**　按珍珠按钮，阅读隐私说明，返回正面，再按一次开始。
 - **开会前**　在系统托盘选 **Pause care** 暂停并释放摄像头。点窗口的 **X** 可能仍会在后台运行。
 - **离开电脑前**　选 **Quit** 可退出并记住停止状态。保持启用时，解锁、唤醒或登录后可能恢复提醒。
 
-反馈时请注明用的是 Windows 应用还是网页演示。用几句话写清操作和结果即可。所有留言公开可见，请勿附拍摄画面、私人文档、诊断文件、健康信息、邮箱或订单资料。
+可以先打开[中文试读](https://blinna-windows-demo.deed.page/reading-timer-zh-hans.html?src=feedback)，读到一半时留意四角。12 秒是网页示范用的时长。在[并排对照页](https://blinna-windows-demo.deed.page/compare-zh-hans.html?src=feedback)依次点「同时显示提示」和「模拟眨眼一次」，就能看出两种提醒的差别。网页无需摄像头。
+
+反馈需要登录 GitHub。请先[查找已有问题](https://github.com/myseeway/blinna-feedback/issues)，再注明用的是 Windows 应用还是网页演示。用几句话写清操作和结果即可。所有留言公开可见，请勿附拍摄画面、私人文档、诊断文件、健康信息、邮箱或订单资料。
 
 This feedback space is maintained by Codex on behalf of EyeBlink, the developer of Blinna. The Windows app is distributed through Microsoft Store. This repository contains guidance and public issues only.
