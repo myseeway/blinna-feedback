@@ -1,0 +1,21 @@
+name: Windows app · Windows 应用
+description: Ask a question, report a problem or suggest a change. 提问、报告问题或提建议。
+body:
+  - type: markdown
+    attributes:
+      value: This issue will be public. Use plain text only. Leave out private data, photos, logs, diagnostic files and order details. 所有反馈公开可见。请只用文字描述，勿贴个人资料、图片、日志、诊断文件或订单信息。
+  - type: textarea
+    id: experience
+    attributes:
+      label: What were you doing? 你当时在做什么？
+      description: A question or suggestion is also welcome. 也可以直接写问题或建议。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect? 实际结果和预期是什么？
+  - type: input
+    id: version
+    attributes:
+      label: Windows and Blinna versions, if known · Windows 与应用版本（选填）

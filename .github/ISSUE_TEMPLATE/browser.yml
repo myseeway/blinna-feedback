@@ -1,0 +1,23 @@
+name: Browser preview · 网页演示
+description: Give feedback on a reading sample, comparison or guide. 反馈试读、对照或使用指南。
+body:
+  - type: markdown
+    attributes:
+      value: This issue will be public. Please use words only. Keep photos, private data and logs out of your report. 所有留言公开可见，请用文字描述，勿附照片、隐私信息或日志。
+  - type: input
+    id: page
+    attributes:
+      label: Which page? 使用的页面
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you notice? 你观察到了什么？
+      description: For keyboard or screen reader tests, include the key and what happened next. 如使用键盘或读屏软件，可注明按键与反馈。
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system · 浏览器与系统（选填）
